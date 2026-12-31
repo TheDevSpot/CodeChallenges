@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "include": ["App.tsx", "src", "server", "tests"],
+  "compilerOptions": {
+    "strict": true,
+    "types": ["node", "react"],
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  }
+}
